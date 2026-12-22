@@ -44,3 +44,6 @@ The dashboard helps identify profitable categories, high-performing regions, cus
 
 Screenshorts / Demos
 show what the dashboard looks like - [https://github.com/lxhyasinghoffice-lang/ECOMMERCE-SALES-DASHBOARD/blob/main/powerbi%20ss.png](https://github.com/lxhyasinghoffice-lang/ECOMMERCE-SALES-DASHBOARD/blob/main/powerbi%20ss.png)
+## 📊 Dashboard Preview
+
+![E-Commerce Sales Dashboard](powerbi%20ss.png)
